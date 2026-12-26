@@ -1,0 +1,21 @@
+{
+  "name": "dekabr-oylik-test",
+  "version": "1.0.0",
+  "private": true,
+  "license": "ISC",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node main.ts",
+    "start:dev": "ts-node main.ts"
+  },
+  "dependencies": {
+    "@nestjs/common": "^12.7.6",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.15.1"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^7.1.2"
+  }
+}
